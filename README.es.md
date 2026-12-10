@@ -1,0 +1,58 @@
+# Registro de vigilancia de sitios
+
+**Un registro de vigilancia de sitios web trilingüe para equipos pequeños, local ante todo, sin cuenta y sin suscripción. Registramos cada revisión a mano, y el registro guarda la prueba con fecha.**
+
+**Herramienta en línea:** https://oviainc.github.io/site-watch-ledger/
+
+![Flujo de trabajo: registrar una revisión, registro de prueba con fechas, informe semanal](assets/workflow.svg)
+
+![Vista previa de la herramienta: panel con una cifra de días para el vencimiento del certificado y líneas de registro](assets/preview.svg)
+
+## Lo que construimos
+
+Construimos este registro para un trabajo sencillo que sigue importando cada semana: saber qué sitios se revisaron, cuándo ocurrió cada revisión, qué encontró la revisión y qué certificado está a punto de vencer. La memoria y las notas sueltas no pueden responder esas preguntas después. Un registro con fechas sí puede.
+
+Dicho con claridad: la versión 1 es un registro manual. La herramienta no recupera nada, no prueba nada y no vigila nada por sí sola. Visitamos cada sitio, registramos lo que encontramos, y el registro mantiene todo en orden.
+
+Con esta herramienta, nosotros:
+
+- Añadimos un **sitio** una vez, con un nombre, una dirección y una **fecha de vencimiento del certificado** tomada del propio certificado
+- Registramos una **revisión** de un sitio en segundos: la fecha, un estado elegido entre en línea, caído, cambiado o problema, y una nota, con las notas de cambio viviendo en ese campo de nota
+- Vemos un **panel** para cada sitio: los días restantes hasta el vencimiento del certificado, una señal de vencido una vez pasada la fecha, una señal de vence pronto desde los 30 días, y el último estado registrado con su fecha
+- Guardamos un **registro de prueba con fechas**: cada revisión registrada, de la más reciente a la más antigua, cada una ligada a su sitio, su fecha, su estado y su nota
+- Construimos un **informe semanal** solo desde el registro: sitios seguidos, revisiones registradas en los últimos 7 días con sus estados, vencimientos de certificado en 30 días nombrados con sus fechas, y sitios sin revisión en los últimos 7 días nombrados, para que los huecos se vean en lugar de olvidarse
+- Redactamos ese informe en **español, inglés o francés**, en el idioma elegido en la barra de idiomas
+- Exportamos o importamos una **copia de seguridad JSON** de todo, para que el registro completo pase de un dispositivo a otro y siga siendo recuperable
+
+## Para quién lo construimos
+
+Equipos pequeños, estudios, profesionales independientes y propietarios de sitios que cuidan un sitio web o varios, y que quieren una respuesta clara, sobre papel, a qué se revisó esta semana y qué necesita atención después. El registro sirve a cualquier persona que hoy revisa sitios a mano y está cansada de probar esas revisiones de memoria, desde hilos de mensajes o notas sueltas.
+
+## Trilingüe, como corresponde
+
+La interfaz cambia entre **español, English y Français**. El informe semanal también se redacta en el idioma elegido, no solo los botones y los títulos. Cada edición lingüística está escrita correctamente en su idioma, sin pasar por una traducción automática palabra por palabra.
+
+## Cómo funciona la ventaja
+
+- **Sus datos se acumulan aquí.** Cada sitio añadido y cada revisión registrada hacen más sólido el siguiente informe semanal. Un historial con fechas de revisiones es un registro que una libreta en blanco no puede igualar, porque el historial en sí es la prueba.
+- **La profundidad lingüística es el nicho.** Los registros de vigilancia y las herramientas de estado suelen tratar los demás idiomas como un añadido tardío. Escribimos todo el flujo, la interfaz y el informe, en español, inglés y francés desde el principio.
+- **La cuenta atrás de los certificados también se acumula.** Cada sitio lleva su propia fecha de vencimiento, así que la presión de renovación se lee en el propio registro, con semanas de antelación, en lugar de llegar por sorpresa el día en que un certificado cae.
+- **Los huecos también se acumulan.** El informe semanal nombra los sitios sin revisión en los últimos 7 días. Una rutina que nombra sus propios huecos se vuelve más difícil de abandonar, semana tras semana.
+- **Se integra en el ritmo semanal.** Revisar sitios e informar sobre esas revisiones no son tareas puntuales; son un ritmo. Una herramienta situada en ese ritmo permanece.
+- **Los clientes lo ven.** Un informe semanal construido desde un registro con fechas se lee de otro modo que una garantía verbal. La prueba viaja, y la herramienta se descubre a través de los propios informes.
+
+## Local ante todo y privado
+
+No hay cuenta ni servidor. Todo se guarda solo en el almacenamiento local del navegador, en el dispositivo donde se usa la herramienta. Nada se envía a ninguna parte. La herramienta no hace ninguna solicitud a los sitios de la lista: registrar una revisión nunca contacta con el sitio nombrado. Exporte una copia de seguridad con regularidad, e impórtela en otro dispositivo cuando haga falta.
+
+## Uso
+
+Abra la herramienta, añada cada sitio una vez con su fecha de vencimiento de certificado, registre una revisión cada vez que se mire un sitio, y construya el informe semanal al final de la semana. Ningún paso de registro se interpone en el camino.
+
+## La versión gestionada: Prove It on Paper
+
+El Registro de vigilancia de sitios es la puerta de entrada gratuita a **Prove It on Paper**, el sistema de OVIA para registros que valen como prueba: registros con fechas, informes claros y pruebas guardadas en orden. En la herramienta gratuita, las revisiones quedan en nuestras manos, a propósito. En la versión gestionada, la vigilancia en sí se hace para el cliente: revisiones realizadas con un ritmo fijado, resultados registrados en el mismo tipo de registro con fechas, fechas de certificado seguidas antes de su vencimiento, e informe semanal entregado desde el registro. La herramienta gratuita sigue siendo gratuita en cualquier caso; la versión gestionada está ahí cuando la rutina merece delegarse, y el registro construido aquí muestra exactamente cómo es esa rutina.
+
+## Licencia
+
+MIT, ver `LICENSE`.
