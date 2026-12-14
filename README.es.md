@@ -16,6 +16,7 @@ Dicho con claridad: la versión 1 es un registro manual. La herramienta no recup
 
 Con esta herramienta, nosotros:
 
+- Abrir con una **empresa ficticia de demostración**, Verano Studio, cuyos tres sitios de demostración llevan revisiones ya registradas en inglés, francés y español bajo un aviso claramente indicado, para que el registro de prueba con fechas, la cuenta atrás de los certificados y el informe semanal ya tengan con qué trabajar; un clic borra la demostración para siempre y empieza de vacío
 - Añadimos un **sitio** una vez, con un nombre, una dirección y una **fecha de vencimiento del certificado** tomada del propio certificado
 - Registramos una **revisión** de un sitio en segundos: la fecha, un estado elegido entre en línea, caído, cambiado o problema, y una nota, con las notas de cambio viviendo en ese campo de nota
 - Vemos un **panel** para cada sitio: los días restantes hasta el vencimiento del certificado, una señal de vencido una vez pasada la fecha, una señal de vence pronto desde los 30 días, y el último estado registrado con su fecha
@@ -28,9 +29,9 @@ Con esta herramienta, nosotros:
 
 Equipos pequeños, estudios, profesionales independientes y propietarios de sitios que cuidan un sitio web o varios, y que quieren una respuesta clara, sobre papel, a qué se revisó esta semana y qué necesita atención después. El registro sirve a cualquier persona que hoy revisa sitios a mano y está cansada de probar esas revisiones de memoria, desde hilos de mensajes o notas sueltas.
 
-## Trilingüe, como corresponde
+## Idiomas, como debe ser
 
-La interfaz cambia entre **español, English y Français**. El informe semanal también se redacta en el idioma elegido, no solo los botones y los títulos. Cada edición lingüística está escrita correctamente en su idioma, sin pasar por una traducción automática palabra por palabra.
+La interfaz lleva el conjunto completo de idiomas de OVIA: un **selector de 76 idiomas**, el inglés como fuente, los textos de interfaz en francés y español redactados a mano, y los otros 73 idiomas pasando por el mismo flujo de traducción que el sitio de OVIA. El informe semanal sigue redactado en **español, inglés o francés**, en el idioma redactado a mano elegido para él, no solo los botones y los títulos. La interfaz y el texto del informe, en cada uno de esos tres idiomas, están escritos en ese idioma, sin pasar por una traducción automática palabra por palabra.
 
 ## Cómo funciona la ventaja
 

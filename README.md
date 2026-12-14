@@ -16,6 +16,7 @@ Plainly stated: version 1 is a manual log. The tool fetches nothing, pings nothi
 
 With this tool, we:
 
+- Open on a **fictional demo business**, Verano Studio, whose three demo sites carry checks already recorded in English, French and Spanish under a plainly labelled banner, so the dated proof log, the certificate countdown and the weekly report already have something to work on; one click clears the demo permanently and starts empty
 - Add a **site** once, with a name, a URL, and a **certificate expiry date** taken from the certificate itself
 - Record a **check** for a site in seconds: the date, a status chosen from up, down, changed, or issue, and a note, with change notes living in that note field
 - See a **dashboard** for every site: the days left to certificate expiry, an expired flag once the date has passed, an expiring soon flag from 30 days out, and the latest recorded status with its date
@@ -28,9 +29,9 @@ With this tool, we:
 
 Small teams, studios, freelancers, and site owners who look after one website or several, and who want a plain answer, on paper, to what was checked this week and what needs attention next. The ledger suits anyone who checks sites by hand today and is tired of proving those checks from memory, chat threads, or loose notes.
 
-## Trilingual, properly
+## Languages, properly
 
-The interface switches between **English, Français, and Español**. The weekly report is written in the language chosen as well, not only the buttons and headings. Each language edition is written properly in that language, not passed through word-for-word machine translation.
+The interface carries the full OVIA language set: a **76-language picker**, English as the source, the French and Spanish interface wording written by hand, and the other 73 languages running through the same translate flow as the OVIA site. The weekly report stays written in **English, French, or Spanish**, in the hand-set language chosen for it, not only the buttons and headings. The interface and the report wording in each of those three languages are written in that language, not passed through word-for-word machine translation.
 
 ## How the moat works
 

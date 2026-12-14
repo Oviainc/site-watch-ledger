@@ -16,6 +16,7 @@ Dit clairement : la version 1 est un journal manuel. L’outil ne récupère rie
 
 Avec cet outil, nous :
 
+- Ouvrir sur une **entreprise fictive de démonstration**, Verano Studio, dont les trois sites de démonstration portent des vérifications déjà consignées en anglais, en français et en espagnol sous une bannière clairement indiquée, pour que le journal de preuve daté, le compte à rebours des certificats et le rapport hebdomadaire aient déjà de quoi travailler ; un clic efface la démonstration définitivement et repart de zéro
 - Ajoutons un **site** une fois, avec un nom, une adresse et une **date d’expiration du certificat** relevée sur le certificat lui-même
 - Consignons une **vérification** pour un site en quelques secondes : la date, un statut choisi parmi en ligne, hors ligne, modifié ou problème, et une note, les notes de changement vivant dans ce champ de note
 - Voyons un **tableau de bord** pour chaque site : les jours restants avant l’expiration du certificat, un signal expiré une fois la date passée, un signal expire bientôt à partir de 30 jours, et le dernier statut consigné avec sa date
@@ -28,9 +29,9 @@ Avec cet outil, nous :
 
 Les petites équipes, les studios, les travailleurs indépendants et les propriétaires de sites qui veillent sur un site web ou plusieurs, et qui veulent une réponse claire, sur papier, à ce qui a été vérifié cette semaine et à ce qui demande attention ensuite. Le registre convient à toute personne qui vérifie des sites à la main aujourd’hui et qui en a assez de prouver ces vérifications de mémoire, depuis des fils de discussion ou des notes volantes.
 
-## Trilingue, correctement
+## Les langues, correctement
 
-L’interface bascule entre **français, English et Español**. Le rapport hebdomadaire est lui aussi rédigé dans la langue choisie, pas seulement les boutons et les titres. Chaque édition linguistique est écrite correctement dans sa langue, sans passer par une traduction mot à mot automatique.
+L’interface porte l’ensemble complet des langues OVIA : un **sélecteur de 76 langues**, l’anglais comme source, les libellés français et espagnols rédigés à la main, et les 73 autres langues passant par le même flux de traduction que le site OVIA. Le rapport hebdomadaire reste rédigé en **français, en anglais ou en espagnol**, dans la langue rédigée à la main choisie pour lui, pas seulement les boutons et les titres. L’interface et le texte du rapport, dans chacune de ces trois langues, sont écrits dans cette langue, sans passer par une traduction mot à mot automatique.
 
 ## Comment l’avantage se construit
 
