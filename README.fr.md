@@ -1,6 +1,6 @@
 # Registre de veille de sites
 
-**Un journal de veille de sites web trilingue pour les petites équipes, local d’abord, sans compte et sans abonnement. Nous consignons chaque vérification à la main, et le registre garde la preuve datée.**
+**Un journal de veille de sites web pour les petites équipes, local d’abord, sans compte et sans abonnement : rapports écrits en français, anglais et espagnol, interface en 76 langues. Nous consignons chaque vérification à la main, et le registre garde la preuve datée.**
 
 **Outil en ligne :** https://oviainc.github.io/site-watch-ledger/
 
@@ -36,7 +36,7 @@ L’interface porte l’ensemble complet des langues OVIA : un **sélecteur de 7
 ## Comment l’avantage se construit
 
 - **Vos données s’accumulent ici.** Chaque site ajouté et chaque vérification consignée rendent le rapport hebdomadaire suivant plus solide. Un historique daté de vérifications est un registre qu’un carnet vierge ne peut pas égaler, car l’historique lui-même est la preuve.
-- **La profondeur linguistique est le créneau.** Les journaux de veille et les outils de statut traitent souvent les autres langues comme un ajout tardif. Nous avons écrit tout le flux, l’interface et le rapport, en français, en anglais et en espagnol dès le départ.
+- **La profondeur linguistique est le créneau.** Les journaux de veille et les outils de statut traitent souvent les autres langues comme un ajout tardif. Nous avons écrit tout le flux et le rapport, en français, en anglais et en espagnol dès le départ, et l’interface porte 76 langues.
 - **Le compte à rebours des certificats s’accumule aussi.** Chaque site porte sa propre date d’expiration, donc la pression du renouvellement se lit dans le registre lui-même, des semaines à l’avance, au lieu d’arriver par surprise le jour où un certificat tombe.
 - **Les manques s’accumulent aussi.** Le rapport hebdomadaire nomme les sites sans vérification dans les 7 derniers jours. Une routine qui nomme ses propres manques devient plus difficile à abandonner, semaine après semaine.
 - **L’outil s’ancre dans le rythme hebdomadaire.** Vérifier des sites et rendre compte de ces vérifications ne sont pas des tâches ponctuelles ; ce sont un rythme. Un outil placé dans ce rythme reste.

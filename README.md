@@ -1,6 +1,6 @@
 # Site Watch Ledger
 
-**A trilingual website watch log for small teams, local-first, no account, no subscription. We record each check by hand, and the ledger keeps the dated proof.**
+**A local-first website watch log for small teams: reports written in English, French and Spanish, an interface in 76 languages, no account, no subscription. We record each check by hand, and the ledger keeps the dated proof.**
 
 **Live tool:** https://oviainc.github.io/site-watch-ledger/
 
@@ -36,7 +36,7 @@ The interface carries the full OVIA language set: a **76-language picker**, Engl
 ## How the moat works
 
 - **Your data accumulates here.** Every site added and every check recorded makes the next weekly report stronger. A dated history of checks is a record a blank notebook cannot match, because the history itself is the proof.
-- **Language depth is the niche.** Watch logs and status tools often treat other languages as an afterthought. We wrote the full workflow, interface and report, in English, French, and Spanish from the start.
+- **Language depth is the niche.** Watch logs and status tools often treat other languages as an afterthought. We wrote the full workflow and the report in English, French, and Spanish from the start, and the interface carries 76 languages.
 - **The certificate countdown compounds.** Every site carries its own expiry date, so renewal pressure reads from the record itself, weeks ahead, instead of arriving as a surprise on the day a certificate lapses.
 - **The gaps compound too.** The weekly report names the sites with no check in the last 7 days. A routine that names its own gaps gets harder to drift away from, week after week.
 - **It embeds in the weekly workflow.** Checking sites and reporting on those checks are not one-off tasks; they are a rhythm. A tool that sits in that rhythm stays.

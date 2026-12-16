@@ -1,6 +1,6 @@
 # Registro de vigilancia de sitios
 
-**Un registro de vigilancia de sitios web trilingüe para equipos pequeños, local ante todo, sin cuenta y sin suscripción. Registramos cada revisión a mano, y el registro guarda la prueba con fecha.**
+**Un registro de vigilancia de sitios web para equipos pequeños, local ante todo, sin cuenta y sin suscripción: informes escritos en español, inglés y francés, interfaz en 76 idiomas. Registramos cada revisión a mano, y el registro guarda la prueba con fecha.**
 
 **Herramienta en línea:** https://oviainc.github.io/site-watch-ledger/
 
@@ -36,7 +36,7 @@ La interfaz lleva el conjunto completo de idiomas de OVIA: un **selector de 76 i
 ## Cómo funciona la ventaja
 
 - **Sus datos se acumulan aquí.** Cada sitio añadido y cada revisión registrada hacen más sólido el siguiente informe semanal. Un historial con fechas de revisiones es un registro que una libreta en blanco no puede igualar, porque el historial en sí es la prueba.
-- **La profundidad lingüística es el nicho.** Los registros de vigilancia y las herramientas de estado suelen tratar los demás idiomas como un añadido tardío. Escribimos todo el flujo, la interfaz y el informe, en español, inglés y francés desde el principio.
+- **La profundidad lingüística es el nicho.** Los registros de vigilancia y las herramientas de estado suelen tratar los demás idiomas como un añadido tardío. Escribimos todo el flujo y el informe, en español, inglés y francés desde el principio, y la interfaz lleva 76 idiomas.
 - **La cuenta atrás de los certificados también se acumula.** Cada sitio lleva su propia fecha de vencimiento, así que la presión de renovación se lee en el propio registro, con semanas de antelación, en lugar de llegar por sorpresa el día en que un certificado cae.
 - **Los huecos también se acumulan.** El informe semanal nombra los sitios sin revisión en los últimos 7 días. Una rutina que nombra sus propios huecos se vuelve más difícil de abandonar, semana tras semana.
 - **Se integra en el ritmo semanal.** Revisar sitios e informar sobre esas revisiones no son tareas puntuales; son un ritmo. Una herramienta situada en ese ritmo permanece.
