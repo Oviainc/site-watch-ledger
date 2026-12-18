@@ -18,10 +18,11 @@ Avec cet outil, nous :
 
 - Ouvrir sur une **entreprise fictive de démonstration**, Verano Studio, dont les trois sites de démonstration portent des vérifications déjà consignées en anglais, en français et en espagnol sous une bannière clairement indiquée, pour que le journal de preuve daté, le compte à rebours des certificats et le rapport hebdomadaire aient déjà de quoi travailler ; un clic efface la démonstration définitivement et repart de zéro
 - Ajoutons un **site** une fois, avec un nom, une adresse et une **date d’expiration du certificat** relevée sur le certificat lui-même
+- Nommons un **responsable du renouvellement** pour chaque site, la personne qui renouvelle son certificat : le nom figure dans le tableau des sites à côté de la date d’expiration, se définit ou s’efface depuis la liste à tout moment, est compté au tableau de bord, est réparti dans une vue **Par responsable du renouvellement**, et passe dans le rapport hebdomadaire, qui nomme aussi les sites sans responsable au registre, pour qu’un certificat qui expire pointe toujours vers une personne, jamais seulement vers une date
 - Consignons une **vérification** pour un site en quelques secondes : la date, un statut choisi parmi en ligne, hors ligne, modifié ou problème, et une note, les notes de changement vivant dans ce champ de note
 - Voyons un **tableau de bord** pour chaque site : les jours restants avant l’expiration du certificat, un signal expiré une fois la date passée, un signal expire bientôt à partir de 30 jours, et le dernier statut consigné avec sa date
 - Gardons un **journal de preuve daté** : chaque vérification consignée, de la plus récente à la plus ancienne, chacune liée à son site, sa date, son statut et sa note
-- Construisons un **rapport hebdomadaire** à partir du seul registre : sites suivis, vérifications consignées dans les 7 derniers jours avec leurs statuts, expirations de certificat sous 30 jours nommées avec leurs dates, et sites sans vérification dans les 7 derniers jours nommés, pour que les manques se voient au lieu de s’oublier
+- Construisons un **rapport hebdomadaire** à partir du seul registre : sites suivis, vérifications consignées dans les 7 derniers jours avec leurs statuts, expirations de certificat sous 30 jours nommées avec leurs dates et leur responsable du renouvellement quand il est au registre, sites sans vérification dans les 7 derniers jours nommés, et sites sans responsable du renouvellement nommé, pour que les manques se voient au lieu de s’oublier
 - Rédigeons ce rapport en **français, en anglais ou en espagnol**, dans la langue choisie sur la barre de langue
 - Exportons ou importons une **sauvegarde JSON** de l’ensemble, pour que tout le registre passe d’un appareil à l’autre et reste récupérable
 
@@ -38,6 +39,7 @@ L’interface porte l’ensemble complet des langues OVIA : un **sélecteur de 7
 - **Vos données s’accumulent ici.** Chaque site ajouté et chaque vérification consignée rendent le rapport hebdomadaire suivant plus solide. Un historique daté de vérifications est un registre qu’un carnet vierge ne peut pas égaler, car l’historique lui-même est la preuve.
 - **La profondeur linguistique est le créneau.** Les journaux de veille et les outils de statut traitent souvent les autres langues comme un ajout tardif. Nous avons écrit tout le flux et le rapport, en français, en anglais et en espagnol dès le départ, et l’interface porte 76 langues.
 - **Le compte à rebours des certificats s’accumule aussi.** Chaque site porte sa propre date d’expiration, donc la pression du renouvellement se lit dans le registre lui-même, des semaines à l’avance, au lieu d’arriver par surprise le jour où un certificat tombe.
+- **Le responsable fait partie du registre aussi.** Une date sans nom attaché est une alerte que personne ne détient. Le responsable du renouvellement siège dans le même registre que la date d’expiration, donc le compte à rebours pointe vers une personne, et les sites qui en manquent encore restent visibles dans la vue et le rapport jusqu’à ce que chaque certificat ait un nom.
 - **Les manques s’accumulent aussi.** Le rapport hebdomadaire nomme les sites sans vérification dans les 7 derniers jours. Une routine qui nomme ses propres manques devient plus difficile à abandonner, semaine après semaine.
 - **L’outil s’ancre dans le rythme hebdomadaire.** Vérifier des sites et rendre compte de ces vérifications ne sont pas des tâches ponctuelles ; ce sont un rythme. Un outil placé dans ce rythme reste.
 - **Les clients le voient.** Un rapport hebdomadaire construit à partir d’un journal daté se lit autrement qu’une assurance verbale. La preuve circule, et l’outil se découvre à travers les rapports eux-mêmes.
@@ -48,7 +50,7 @@ Il n’y a ni compte ni serveur. Tout est stocké uniquement dans le stockage lo
 
 ## Utilisation
 
-Ouvrez l’outil, ajoutez chaque site une fois avec sa date d’expiration de certificat, consignez une vérification chaque fois qu’un site est regardé, et construisez le rapport hebdomadaire en fin de semaine. Aucune étape d’inscription ne se met en travers.
+Ouvrez l’outil, ajoutez chaque site une fois avec sa date d’expiration de certificat et le nom de la personne qui le renouvelle, consignez une vérification chaque fois qu’un site est regardé, et construisez le rapport hebdomadaire en fin de semaine. Aucune étape d’inscription ne se met en travers.
 
 ## La version gérée : Prove It on Paper
 

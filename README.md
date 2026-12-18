@@ -18,10 +18,11 @@ With this tool, we:
 
 - Open on a **fictional demo business**, Verano Studio, whose three demo sites carry checks already recorded in English, French and Spanish under a plainly labelled banner, so the dated proof log, the certificate countdown and the weekly report already have something to work on; one click clears the demo permanently and starts empty
 - Add a **site** once, with a name, a URL, and a **certificate expiry date** taken from the certificate itself
+- Name a **renewal owner** for each site, the person who renews its certificate: the name sits in the sites table beside the expiry date, can be set or cleared from the list at any time, is counted on the dashboard, is split in a **By renewal owner** view, and travels into the weekly report, which also names the sites with no owner on record, so an expiring certificate always points at a person, never only at a date
 - Record a **check** for a site in seconds: the date, a status chosen from up, down, changed, or issue, and a note, with change notes living in that note field
 - See a **dashboard** for every site: the days left to certificate expiry, an expired flag once the date has passed, an expiring soon flag from 30 days out, and the latest recorded status with its date
 - Keep a **dated proof log**: every check ever recorded, newest first, each one tied to its site, its date, its status, and its note
-- Build a **weekly report** from the record only: sites watched, checks recorded in the last 7 days with their statuses, certificate expiries within 30 days named with their dates, and sites with no check in the last 7 days named, so the gaps are visible instead of forgotten
+- Build a **weekly report** from the record only: sites watched, checks recorded in the last 7 days with their statuses, certificate expiries within 30 days named with their dates and their renewal owner where one is on record, sites with no check in the last 7 days named, and sites with no renewal owner named, so the gaps are visible instead of forgotten
 - Write that report in **English, French, or Spanish**, in the language chosen on the language bar
 - Export or import a **JSON backup** of everything, so the whole record moves between devices and stays recoverable
 
@@ -38,6 +39,7 @@ The interface carries the full OVIA language set: a **76-language picker**, Engl
 - **Your data accumulates here.** Every site added and every check recorded makes the next weekly report stronger. A dated history of checks is a record a blank notebook cannot match, because the history itself is the proof.
 - **Language depth is the niche.** Watch logs and status tools often treat other languages as an afterthought. We wrote the full workflow and the report in English, French, and Spanish from the start, and the interface carries 76 languages.
 - **The certificate countdown compounds.** Every site carries its own expiry date, so renewal pressure reads from the record itself, weeks ahead, instead of arriving as a surprise on the day a certificate lapses.
+- **The owner is part of the record too.** A date with no name attached is a warning nobody owns. The renewal owner sits on the same record as the expiry date, so the countdown points at a person, and the sites still missing one stay visible in the view and the report until every certificate has a name.
 - **The gaps compound too.** The weekly report names the sites with no check in the last 7 days. A routine that names its own gaps gets harder to drift away from, week after week.
 - **It embeds in the weekly workflow.** Checking sites and reporting on those checks are not one-off tasks; they are a rhythm. A tool that sits in that rhythm stays.
 - **Clients see it.** A weekly report built from a dated log reads differently from a verbal assurance. The proof travels, and the tool is discovered through the reports themselves.
@@ -48,7 +50,7 @@ There is no account and no server. Everything is stored only in the browser loca
 
 ## Use it
 
-Open the tool, add each site once with its certificate expiry date, record a check each time a site is looked at, and build the weekly report at the end of the week. No sign-up step stands in the way.
+Open the tool, add each site once with its certificate expiry date and the name of the person who renews it, record a check each time a site is looked at, and build the weekly report at the end of the week. No sign-up step stands in the way.
 
 ## The managed version: Prove It on Paper
 

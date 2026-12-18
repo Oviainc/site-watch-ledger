@@ -18,10 +18,11 @@ Con esta herramienta, nosotros:
 
 - Abrir con una **empresa ficticia de demostración**, Verano Studio, cuyos tres sitios de demostración llevan revisiones ya registradas en inglés, francés y español bajo un aviso claramente indicado, para que el registro de prueba con fechas, la cuenta atrás de los certificados y el informe semanal ya tengan con qué trabajar; un clic borra la demostración para siempre y empieza de vacío
 - Añadimos un **sitio** una vez, con un nombre, una dirección y una **fecha de vencimiento del certificado** tomada del propio certificado
+- Nombramos un **responsable de la renovación** para cada sitio, la persona que renueva su certificado: el nombre figura en la tabla de sitios junto a la fecha de vencimiento, se define o se borra desde la lista en cualquier momento, se cuenta en el panel, se reparte en una vista **Por responsable de la renovación**, y pasa al informe semanal, que también nombra los sitios sin responsable en el registro, para que un certificado que vence apunte siempre a una persona, nunca solo a una fecha
 - Registramos una **revisión** de un sitio en segundos: la fecha, un estado elegido entre en línea, caído, cambiado o problema, y una nota, con las notas de cambio viviendo en ese campo de nota
 - Vemos un **panel** para cada sitio: los días restantes hasta el vencimiento del certificado, una señal de vencido una vez pasada la fecha, una señal de vence pronto desde los 30 días, y el último estado registrado con su fecha
 - Guardamos un **registro de prueba con fechas**: cada revisión registrada, de la más reciente a la más antigua, cada una ligada a su sitio, su fecha, su estado y su nota
-- Construimos un **informe semanal** solo desde el registro: sitios seguidos, revisiones registradas en los últimos 7 días con sus estados, vencimientos de certificado en 30 días nombrados con sus fechas, y sitios sin revisión en los últimos 7 días nombrados, para que los huecos se vean en lugar de olvidarse
+- Construimos un **informe semanal** solo desde el registro: sitios seguidos, revisiones registradas en los últimos 7 días con sus estados, vencimientos de certificado en 30 días nombrados con sus fechas y su responsable de la renovación cuando está en el registro, sitios sin revisión en los últimos 7 días nombrados, y sitios sin responsable de la renovación nombrado, para que los huecos se vean en lugar de olvidarse
 - Redactamos ese informe en **español, inglés o francés**, en el idioma elegido en la barra de idiomas
 - Exportamos o importamos una **copia de seguridad JSON** de todo, para que el registro completo pase de un dispositivo a otro y siga siendo recuperable
 
@@ -38,6 +39,7 @@ La interfaz lleva el conjunto completo de idiomas de OVIA: un **selector de 76 i
 - **Sus datos se acumulan aquí.** Cada sitio añadido y cada revisión registrada hacen más sólido el siguiente informe semanal. Un historial con fechas de revisiones es un registro que una libreta en blanco no puede igualar, porque el historial en sí es la prueba.
 - **La profundidad lingüística es el nicho.** Los registros de vigilancia y las herramientas de estado suelen tratar los demás idiomas como un añadido tardío. Escribimos todo el flujo y el informe, en español, inglés y francés desde el principio, y la interfaz lleva 76 idiomas.
 - **La cuenta atrás de los certificados también se acumula.** Cada sitio lleva su propia fecha de vencimiento, así que la presión de renovación se lee en el propio registro, con semanas de antelación, en lugar de llegar por sorpresa el día en que un certificado cae.
+- **El responsable también forma parte del registro.** Una fecha sin nombre adjunto es un aviso que nadie posee. El responsable de la renovación está en el mismo registro que la fecha de vencimiento, así que la cuenta atrás apunta a una persona, y los sitios que aún carecen de uno permanecen visibles en la vista y el informe hasta que cada certificado tenga un nombre.
 - **Los huecos también se acumulan.** El informe semanal nombra los sitios sin revisión en los últimos 7 días. Una rutina que nombra sus propios huecos se vuelve más difícil de abandonar, semana tras semana.
 - **Se integra en el ritmo semanal.** Revisar sitios e informar sobre esas revisiones no son tareas puntuales; son un ritmo. Una herramienta situada en ese ritmo permanece.
 - **Los clientes lo ven.** Un informe semanal construido desde un registro con fechas se lee de otro modo que una garantía verbal. La prueba viaja, y la herramienta se descubre a través de los propios informes.
@@ -48,7 +50,7 @@ No hay cuenta ni servidor. Todo se guarda solo en el almacenamiento local del na
 
 ## Uso
 
-Abra la herramienta, añada cada sitio una vez con su fecha de vencimiento de certificado, registre una revisión cada vez que se mire un sitio, y construya el informe semanal al final de la semana. Ningún paso de registro se interpone en el camino.
+Abra la herramienta, añada cada sitio una vez con su fecha de vencimiento de certificado y el nombre de la persona que lo renueva, registre una revisión cada vez que se mire un sitio, y construya el informe semanal al final de la semana. Ningún paso de registro se interpone en el camino.
 
 ## La versión gestionada: Prove It on Paper
 
